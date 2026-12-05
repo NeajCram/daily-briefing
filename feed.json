@@ -1,42 +1,43 @@
 {
-  "date": "Saturday 5 December 2026",
-  "updated": "5 Dec 2026, 6:46 AM AEST",
+  "date": "Sunday 6 December 2026",
+  "updated": "6 Dec 2026, 6:45 AM AEST",
   "sections": [
     {
       "name": "World",
       "items": [
-        "UK and France accuse Russia over 'fake' transcript (Details differ)",
-        "At least 62 killed in riots in Indonesia's Papua region (Developing)",
-        "Five dead in incident at Russian nuclear centre in Sarov (Developing)"
+        "Australian among eight hostages killed at Pakistan mine camp (Developing) (Details differ)",
+        "John Bolton sentenced to six months in prison",
+        "Trump backs Nvidia's Jensen Huang after Senate grilling (Developing)"
       ]
     },
     {
       "name": "Australia",
       "items": [
-        "Woolworths data breach could be among Australia's largest (Developing)",
-        "Eight arrested over alleged network that hid Dezi Freeman (Details differ)",
-        "Sydney heatwave breaks December records"
+        "Heat returns to southern states with extreme fire danger",
+        "Court finds Woolworths misled shoppers with Prices Dropped tickets",
+        "Weak GDP growth eases pressure on the Reserve Bank"
       ]
     },
     {
       "name": "Moreton Bay",
       "items": [
-        "Most inspected pools fail safety standards",
-        "Green bins pass 63,000 tonnes",
-        "Deception Bay basin targets stormwater pollution"
+        "Domestic abuse service reports demand doubling",
+        "New Morayfield retail precinct and gym open",
+        "Santa Express to stop at three Moreton Bay stations"
       ]
     },
     {
       "name": "Mauritius",
       "items": [
-        "Unions push back on pension reform proposals",
-        "Government defends National Crime Agency bill",
-        "NGO calls for stronger political leadership on HIV"
+        "PM targets foreign currency hoarding amid FX shortage",
+        "Rodrigues marine conservation grant still unsigned"
       ]
     },
     {
       "name": "Claude",
-      "items": []
+      "items": [
+        "Anthropic joins tech giants in AI principles presented to King Charles"
+      ]
     }
   ]
 }
