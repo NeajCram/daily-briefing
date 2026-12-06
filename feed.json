@@ -1,42 +1,39 @@
 {
-  "date": "Sunday 6 December 2026",
-  "updated": "6 Dec 2026, 6:45 AM AEST",
+  "date": "Monday 7 December 2026",
+  "updated": "7 Dec 2026, 6:45 AM AEST",
   "sections": [
     {
       "name": "World",
       "items": [
-        "Australian among eight hostages killed at Pakistan mine camp (Developing) (Details differ)",
-        "John Bolton sentenced to six months in prison",
-        "Trump backs Nvidia's Jensen Huang after Senate grilling (Developing)"
+        "Iran claims US jet near Hormuz was downed by friendly fire (Developing) (Details differ)",
+        "US executes Fort Hood shooter Nidal Hasan by firing squad",
+        "Tunnel fire in China kills 26"
       ]
     },
     {
       "name": "Australia",
       "items": [
-        "Heat returns to southern states with extreme fire danger",
-        "Court finds Woolworths misled shoppers with Prices Dropped tickets",
-        "Weak GDP growth eases pressure on the Reserve Bank"
+        "Liberal landslide in Victorian election (Developing)",
+        "Albanese says he will lead Labor to the 2028 election",
+        "Remains found after suspected shark attack at Narooma"
       ]
     },
     {
       "name": "Moreton Bay",
-      "items": [
-        "Domestic abuse service reports demand doubling",
-        "New Morayfield retail precinct and gym open",
-        "Santa Express to stop at three Moreton Bay stations"
-      ]
+      "items": []
     },
     {
       "name": "Mauritius",
       "items": [
-        "PM targets foreign currency hoarding amid FX shortage",
-        "Rodrigues marine conservation grant still unsigned"
+        "Rs 65 million drug haul seized in Grand-Baie (Unconfirmed)",
+        "Price ceilings set for mineral water in restaurants",
+        "Mauritius hosts US-Africa Business Summit"
       ]
     },
     {
       "name": "Claude",
       "items": [
-        "Anthropic joins tech giants in AI principles presented to King Charles"
+        "Anthropic and OpenAI disclose cryptography weaknesses found while testing models"
       ]
     }
   ]
