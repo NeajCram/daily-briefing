@@ -1,21 +1,22 @@
 {
   "date": "Monday 7 December 2026",
-  "updated": "7 Dec 2026, 6:45 AM AEST",
+  "updated": "7 Dec 2026, 4:58 PM AEST",
   "sections": [
     {
       "name": "World",
       "items": [
-        "Iran claims US jet near Hormuz was downed by friendly fire (Developing) (Details differ)",
-        "US executes Fort Hood shooter Nidal Hasan by firing squad",
-        "Tunnel fire in China kills 26"
+        "Gadi Eisenkot says he can form a new Israeli government (Developing)",
+        "Israeli strike kills Hamas armed wing leader in Gaza (Details differ)",
+        "Chuck Schumer to retire in 2028"
       ]
     },
     {
       "name": "Australia",
       "items": [
-        "Liberal landslide in Victorian election (Developing)",
-        "Albanese says he will lead Labor to the 2028 election",
-        "Remains found after suspected shark attack at Narooma"
+        "Woolworths customer data listed for sale on dark web (Unconfirmed)",
+        "Australian killed in Pakistan mine attack named as Shane Hudson (Details differ)",
+        "Returned traveller tested for Ebola in NSW (Developing)",
+        "Monash IVF patient data stolen in cyber attack"
       ]
     },
     {
@@ -25,16 +26,12 @@
     {
       "name": "Mauritius",
       "items": [
-        "Rs 65 million drug haul seized in Grand-Baie (Unconfirmed)",
-        "Price ceilings set for mineral water in restaurants",
-        "Mauritius hosts US-Africa Business Summit"
+        "Metro Express extends hours for the holidays"
       ]
     },
     {
       "name": "Claude",
-      "items": [
-        "Anthropic and OpenAI disclose cryptography weaknesses found while testing models"
-      ]
+      "items": []
     }
   ]
 }
