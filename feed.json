@@ -1,32 +1,37 @@
 {
-  "date": "Tuesday 8 December 2026",
-  "updated": "8 Dec 2026, 6:45 AM AEST",
+  "date": "Wednesday 9 December 2026",
+  "updated": "9 Dec 2026, 6:45 AM AEST",
   "sections": [
     {
       "name": "World",
       "items": [
-        "CIA director says team that captured Maduro is now focused on Cuba (Unconfirmed)",
-        "US-China tech rivalry extends to humanoid robots"
+        "Far-right AfD to lead a German state government for the first time since WWII",
+        "Trump threatens troop pullout and Ukraine aid cuts if US government shuts down (Developing)",
+        "US indicts CEO over alleged Nvidia chip smuggling to China (Developing)"
       ]
     },
     {
       "name": "Australia",
       "items": [
-        "Treasury forecasts rising unemployment and a difficult 2027",
-        "Deaths in custody reach record high",
-        "National inquiry into racism against First Nations people reports today (Developing)",
-        "NSW traveller tests negative for Ebola"
+        "Reserve Bank holds cash rate at 4.85%",
+        "Racism inquiry calls for national truth-telling process",
+        "Australia Post hack exposes data of 5 million customers",
+        "Woolworths online services still down after second cyber incident"
       ]
     },
     {
       "name": "Moreton Bay",
-      "items": []
+      "items": [
+        "State rejects Beachmere motorsport park",
+        "Moreton Bay rents keep climbing despite new social housing",
+        "Council maps footpaths and venues for accessibility"
+      ]
     },
     {
       "name": "Mauritius",
       "items": [
-        "Funding for Rodrigues marine conservation project halved",
-        "Lawyer questions minister over Saudi trip after chikungunya diagnosis (Details differ)"
+        "Baie-du-Cap residents block road over water cuts",
+        "Parliament questions move to cancel teachers' union leader's licence (Developing)"
       ]
     },
     {
