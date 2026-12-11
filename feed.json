@@ -1,42 +1,44 @@
 {
-  "date": "Friday 11 December 2026",
-  "updated": "11 Dec 2026, 6:45 AM AEST",
+  "date": "Saturday 12 December 2026",
+  "updated": "12 Dec 2026, 6:45 AM AEST",
   "sections": [
     {
       "name": "World",
       "items": [
-        "Knesset set to vote on Eisenkot government, which would end Netanyahu's rule (Developing)",
-        "Putin to bolster military forces on Russia's border with Europe",
-        "Luigi Mangione to face state murder trial after double jeopardy claim rejected"
+        "Gadi Eisenkot sworn in as Israel's prime minister, ending Netanyahu's rule",
+        "Kyiv car bomb kills Ukrainian general; Russian strikes on buses kill 25 (Developing)",
+        "Indonesia elects a new vice-president"
       ]
     },
     {
       "name": "Australia",
       "items": [
-        "Mid-year budget to cut $13 billion, but almost none this year (Developing)",
-        "Hackers threaten to release Monash IVF patient data unless ransom paid (Unconfirmed)",
-        "Two dead in head-on crash near Wagga Wagga (Developing)"
+        "Mid-year budget cuts NDIS, halves home battery subsidy and delays 22 projects",
+        "Wave of cyber attacks widens to Bunnings, Crown and others (Developing)",
+        "Bondi lifesavers reflect a year after the Archer Park attack"
       ]
     },
     {
       "name": "Moreton Bay",
       "items": [
-        "Council moves to sell Woodford land back to Woodfordia",
-        "Council seeks interim plan for 12,500 Elimbah homes",
-        "Shark bite kits installed on Bribie Island"
+        "Severe heat forecast for south-east Queensland this weekend",
+        "Police begin Christmas road safety blitz",
+        "Caboolture Hospital Christmas appeal seeks support"
       ]
     },
     {
       "name": "Mauritius",
       "items": [
-        "Rodrigues steps up checks after foot-and-mouth detected in Mauritius",
-        "UN recognises 147,000 km² of extended continental shelf around Rodrigues",
-        "Casela wildlife encounters suspended after cheetah attack on tourist"
+        "US-Africa Business Summit closes with $5.9 billion in deals",
+        "Unions condemn moves to deregister teachers' union leader (Details differ)",
+        "Search continues for missing French tourist at Pointe-aux-Canonniers"
       ]
     },
     {
       "name": "Claude",
-      "items": []
+      "items": [
+        "Anthropic raises its AI risk assessments and delays next pretraining run"
+      ]
     }
   ]
 }
