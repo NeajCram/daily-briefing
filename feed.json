@@ -1,44 +1,41 @@
 {
-  "date": "Saturday 12 December 2026",
-  "updated": "12 Dec 2026, 6:45 AM AEST",
+  "date": "Sunday 13 December 2026",
+  "updated": "13 Dec 2026, 6:45 AM AEST",
   "sections": [
     {
       "name": "World",
       "items": [
-        "Gadi Eisenkot sworn in as Israel's prime minister, ending Netanyahu's rule",
-        "Kyiv car bomb kills Ukrainian general; Russian strikes on buses kill 25 (Developing)",
-        "Indonesia elects a new vice-president"
+        "Russia and Ukraine agree holiday ceasefire (Details differ)",
+        "Explosives factory blast near Belgrade injures about 700 (Developing)",
+        "Belgian prime minister resigns over budget deadlock"
       ]
     },
     {
       "name": "Australia",
       "items": [
-        "Mid-year budget cuts NDIS, halves home battery subsidy and delays 22 projects",
-        "Wave of cyber attacks widens to Bunnings, Crown and others (Developing)",
-        "Bondi lifesavers reflect a year after the Archer Park attack"
+        "Woolworths hack causes empty shelves in several states (Developing)",
+        "One Nation wins a second Victorian seat (Developing)",
+        "Tasmanian government system hit by cyber attack"
       ]
     },
     {
       "name": "Moreton Bay",
       "items": [
-        "Severe heat forecast for south-east Queensland this weekend",
-        "Police begin Christmas road safety blitz",
-        "Caboolture Hospital Christmas appeal seeks support"
+        "Heatwave warnings across Queensland for the start of the holidays",
+        "$1.28 million outdoor art gallery opens across Moreton Bay"
       ]
     },
     {
       "name": "Mauritius",
       "items": [
-        "US-Africa Business Summit closes with $5.9 billion in deals",
-        "Unions condemn moves to deregister teachers' union leader (Details differ)",
-        "Search continues for missing French tourist at Pointe-aux-Canonniers"
+        "Mauritius and India sign mobile early-warning alert deal",
+        "Businessman wanted by Madagascar granted bail",
+        "Police sergeant accused in Élodie Thomas shooting granted bail"
       ]
     },
     {
       "name": "Claude",
-      "items": [
-        "Anthropic raises its AI risk assessments and delays next pretraining run"
-      ]
+      "items": []
     }
   ]
 }
