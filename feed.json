@@ -1,41 +1,42 @@
 {
-  "date": "Sunday 13 December 2026",
-  "updated": "13 Dec 2026, 6:45 AM AEST",
+  "date": "Monday 14 December 2026",
+  "updated": "14 Dec 2026, 6:45 AM AEST",
   "sections": [
     {
       "name": "World",
       "items": [
-        "Russia and Ukraine agree holiday ceasefire (Details differ)",
-        "Explosives factory blast near Belgrade injures about 700 (Developing)",
-        "Belgian prime minister resigns over budget deadlock"
+        "Belgrade explosives plant blast toll rises to 13 (Developing)",
+        "Israel's new foreign minister signals a reset",
+        "Nationwide US rallies for immigrant chef killed in subway attack"
       ]
     },
     {
       "name": "Australia",
       "items": [
-        "Woolworths hack causes empty shelves in several states (Developing)",
-        "One Nation wins a second Victorian seat (Developing)",
-        "Tasmanian government system hit by cyber attack"
+        "Australia marks one year since the Bondi terror attack",
+        "PM presses AI company chiefs over wave of cyber attacks",
+        "Poll shows falling confidence in the federal government"
       ]
     },
     {
       "name": "Moreton Bay",
       "items": [
-        "Heatwave warnings across Queensland for the start of the holidays",
-        "$1.28 million outdoor art gallery opens across Moreton Bay"
+        "Heatwave to continue across south-east Queensland until mid-week"
       ]
     },
     {
       "name": "Mauritius",
       "items": [
-        "Mauritius and India sign mobile early-warning alert deal",
-        "Businessman wanted by Madagascar granted bail",
-        "Police sergeant accused in Élodie Thomas shooting granted bail"
+        "Parliament passes constitutional amendment for National Crime Agency",
+        "Former PM's wife questioned over seized luxury watches (Developing)",
+        "PSAC pass rate falls to 74.22%"
       ]
     },
     {
       "name": "Claude",
-      "items": []
+      "items": [
+        "Dario Amodei tells PM Anthropic wants to help on AI regulation and cyber defence"
+      ]
     }
   ]
 }
