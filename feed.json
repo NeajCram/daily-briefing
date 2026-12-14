@@ -1,42 +1,41 @@
 {
-  "date": "Monday 14 December 2026",
-  "updated": "14 Dec 2026, 6:45 AM AEST",
+  "date": "Tuesday 15 December 2026",
+  "updated": "15 Dec 2026, 6:44 AM AEST",
   "sections": [
     {
       "name": "World",
       "items": [
-        "Belgrade explosives plant blast toll rises to 13 (Developing)",
-        "Israel's new foreign minister signals a reset",
-        "Nationwide US rallies for immigrant chef killed in subway attack"
+        "Putin defends Ukraine war in G20 video address (Developing)",
+        "Deadly earthquake in north-west China (Details differ)",
+        "About 50 workers trapped after Indian coal mine blast (Developing)"
       ]
     },
     {
       "name": "Australia",
       "items": [
-        "Australia marks one year since the Bondi terror attack",
-        "PM presses AI company chiefs over wave of cyber attacks",
-        "Poll shows falling confidence in the federal government"
+        "Woolworths says cyber attack has cost about $180 million in sales",
+        "Australia Post customer data offered for sale on dark web (Unconfirmed)",
+        "Christian Brothers moved $542 million in assets as abuse claims mounted (Details differ)"
       ]
     },
     {
       "name": "Moreton Bay",
       "items": [
-        "Heatwave to continue across south-east Queensland until mid-week"
+        "Brisbane-north teen accused of terror plot faces almost 300 more charges",
+        "Cool change due Wednesday night as heatwave continues"
       ]
     },
     {
       "name": "Mauritius",
       "items": [
-        "Parliament passes constitutional amendment for National Crime Agency",
-        "Former PM's wife questioned over seized luxury watches (Developing)",
-        "PSAC pass rate falls to 74.22%"
+        "Rodrigues on cyclone alert as Bertrand approaches (Developing)",
+        "Cabinet overturns deregistration of union leader Bhojun",
+        "Final talks on 2027 pay compensation set for Wednesday"
       ]
     },
     {
       "name": "Claude",
-      "items": [
-        "Dario Amodei tells PM Anthropic wants to help on AI regulation and cyber defence"
-      ]
+      "items": []
     }
   ]
 }
