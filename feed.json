@@ -1,41 +1,46 @@
 {
-  "date": "Wednesday 16 December 2026",
-  "updated": "16 Dec 2026, 6:45 AM AEST",
+  "date": "Thursday 17 December 2026",
+  "updated": "17 Dec 2026, 6:46 AM AEST",
   "sections": [
     {
       "name": "World",
       "items": [
-        "G20 leaders split on trade, conflicts and AI risks (Developing)",
-        "More than 50 still trapped in Indian coal mine; two arrested (Details differ)",
-        "Entire police force of Oklahoma town resigns after 70-year-old tasered"
+        "Israeli strike on UN facility in Syria kills two peacekeepers",
+        "Trump envoys attend Russia–Ukraine prisoner swap",
+        "G20 update: Trump offers 'mutual guardrails' on AI"
       ]
     },
     {
       "name": "Australia",
       "items": [
-        "Housing market loses $500 billion in value",
-        "Lowy report says Australia cannot defend itself without US help",
-        "Vietnam rejects claims it abducted Australian activist Hiep Tran (Details differ)"
+        "Foreign stake in Santos sparks national-interest fears",
+        "National Redress Scheme gets $234m extension",
+        "Victorian election shows old labels no longer fit"
       ]
     },
     {
       "name": "Moreton Bay",
       "items": [
-        "Heavy Bruce Highway holiday traffic forecast from Friday",
-        "$1.5 million Dayboro skate park upgrade opens",
-        "Wheelchair-accessible swing opens in Petrie"
+        "Christmas posting deadlines approaching",
+        "Brisbane Bullets headline free Petrie festival",
+        "Narangba Eagles add powerchair football team"
       ]
     },
     {
       "name": "Mauritius",
       "items": [
-        "Police examine whether Osterlog killing scene was staged (Unconfirmed)",
-        "Police say missing French tourist did not leave by land"
+        "Mauritius–EU fisheries deal could bring about €750,000 a year",
+        "Opposition party calls for asbestos housing rebuild programme"
       ]
     },
     {
       "name": "Claude",
-      "items": []
+      "items": [
+        "US states sue AI companies, including Anthropic, over 'high-risk' models",
+        "Model Hardware Standard extended to sensors and robots with Arm",
+        "Anthropic disrupts Claude use in deceptive Russian military recruitment",
+        "Policy principles for embedding independent evaluators"
+      ]
     }
   ]
 }
