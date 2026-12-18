@@ -1,43 +1,44 @@
 {
-  "date": "Friday 18 December 2026",
-  "updated": "18 Dec 2026, 6:45 AM AEST",
+  "date": "Saturday 19 December 2026",
+  "updated": "19 Dec 2026, 6:45 AM AEST",
   "sections": [
     {
       "name": "World",
       "items": [
-        "US Congress overrides Trump veto of Epstein files bill",
-        "UK plans to replace the House of Lords",
-        "Japan drops plan to loosen its nuclear weapons ban",
-        "India coal mine death toll rises to at least 33"
+        "Elizabeth Holmes seeks to overturn Theranos fraud conviction",
+        "Satellite images show China's Himalayan mega-dam taking shape",
+        "Keith Richards urged Tony Blair to back Iraq war, files show"
       ]
     },
     {
       "name": "Australia",
       "items": [
-        "Coles cyber attack may have been AI-assisted and bigger than reported",
-        "Yotpo data breach hits major retailers",
-        "Regulator lets networks charge all customers for public EV chargers"
+        "Antisemitism royal commission delivers final report",
+        "ESA rejects Australia's final bid to fly Katherine Bennell-Pegg",
+        "Helen Haines calls her recovery the toughest battle of her life"
       ]
     },
     {
       "name": "Moreton Bay",
       "items": [
-        "Council reports record $1.2bn budget in year in review",
-        "SharkSmart grants open to Moreton Bay groups",
-        "Free mental health support in Strathpine over Christmas"
+        "Showers and storms forecast for south-east Queensland this weekend",
+        "Stay cyber-smart this Christmas",
+        "Tribe 55 program planned for over-55s"
       ]
     },
     {
       "name": "Mauritius",
       "items": [
-        "Final tripartite round held on 2027 salary compensation",
-        "Argy road death: teenager dies a month after his father",
-        "Saint-Hubert killing: suspect remanded on murder charge"
+        "Rodrigues regional elections set for 7 February 2027",
+        "Tourist attacked by cheetah at Casela speaks out",
+        "Government says 2,950 social housing units done by end of December"
       ]
     },
     {
       "name": "Claude",
-      "items": []
+      "items": [
+        "Anthropic launches Claude Conjectures"
+      ]
     }
   ]
 }
