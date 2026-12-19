@@ -1,43 +1,39 @@
 {
-  "date": "Saturday 19 December 2026",
-  "updated": "19 Dec 2026, 6:45 AM AEST",
+  "date": "Sunday 20 December 2026",
+  "updated": "20 Dec 2026, 6:46 AM AEST",
   "sections": [
     {
       "name": "World",
       "items": [
-        "Elizabeth Holmes seeks to overturn Theranos fraud conviction",
-        "Satellite images show China's Himalayan mega-dam taking shape",
-        "Keith Richards urged Tony Blair to back Iraq war, files show"
+        "Romania blames Russia for drone strikes on ships in its waters",
+        "Ukraine charges man over Kyiv car bomb that killed four",
+        "New York chef's death becomes symbol of anti-Asian violence"
       ]
     },
     {
       "name": "Australia",
       "items": [
-        "Antisemitism royal commission delivers final report",
-        "ESA rejects Australia's final bid to fly Katherine Bennell-Pegg",
-        "Helen Haines calls her recovery the toughest battle of her life"
+        "Australia paid Naoero over $500m for offshore detention programs",
+        "Nearly 5,000 hit by AMP Bank data breach",
+        "Security veterans reject Bondi inquiry's 'no intelligence failure' finding"
       ]
     },
     {
       "name": "Moreton Bay",
-      "items": [
-        "Showers and storms forecast for south-east Queensland this weekend",
-        "Stay cyber-smart this Christmas",
-        "Tribe 55 program planned for over-55s"
-      ]
+      "items": []
     },
     {
       "name": "Mauritius",
       "items": [
-        "Rodrigues regional elections set for 7 February 2027",
-        "Tourist attacked by cheetah at Casela speaks out",
-        "Government says 2,950 social housing units done by end of December"
+        "Rs 1,000 salary compensation for all workers from January",
+        "360kg of methamphetamine seized at sea",
+        "e-Health project delayed after Rs 563m spent"
       ]
     },
     {
       "name": "Claude",
       "items": [
-        "Anthropic launches Claude Conjectures"
+        "Anthropic expands safeguards on AI research"
       ]
     }
   ]
