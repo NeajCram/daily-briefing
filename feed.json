@@ -1,40 +1,41 @@
 {
-  "date": "Sunday 20 December 2026",
-  "updated": "20 Dec 2026, 6:46 AM AEST",
+  "date": "Monday 21 December 2026",
+  "updated": "21 Dec 2026, 6:45 AM AEST",
   "sections": [
     {
       "name": "World",
       "items": [
-        "Romania blames Russia for drone strikes on ships in its waters",
-        "Ukraine charges man over Kyiv car bomb that killed four",
-        "New York chef's death becomes symbol of anti-Asian violence"
+        "Ukraine attacks Crimea bridge again",
+        "US$1 trillion defence bill fails in US Senate",
+        "Car explosion in Iran called a 'targeted assassination'"
       ]
     },
     {
       "name": "Australia",
       "items": [
-        "Australia paid Naoero over $500m for offshore detention programs",
-        "Nearly 5,000 hit by AMP Bank data breach",
-        "Security veterans reject Bondi inquiry's 'no intelligence failure' finding"
+        "Home Affairs hit by cyber attack",
+        "QantasLink pilots begin week of Christmas work bans",
+        "Disability support app Mable faces fraud and safety claims",
+        "Severe heatwave for southern Australia before Christmas"
       ]
     },
     {
       "name": "Moreton Bay",
-      "items": []
+      "items": [
+        "Wet Christmas forecast for Queensland, with low cyclone chance",
+        "Story Bridge to close for three weeks from 27 December"
+      ]
     },
     {
       "name": "Mauritius",
       "items": [
-        "Rs 1,000 salary compensation for all workers from January",
-        "360kg of methamphetamine seized at sea",
-        "e-Health project delayed after Rs 563m spent"
+        "Village council elections set for 22 August 2027",
+        "PM says the next two months are crucial for the Chagos deal"
       ]
     },
     {
       "name": "Claude",
-      "items": [
-        "Anthropic expands safeguards on AI research"
-      ]
+      "items": []
     }
   ]
 }
