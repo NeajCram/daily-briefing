@@ -1,41 +1,40 @@
 {
-  "date": "Monday 21 December 2026",
-  "updated": "21 Dec 2026, 6:45 AM AEST",
+  "date": "Tuesday 22 December 2026",
+  "updated": "22 Dec 2026, 6:45 AM AEST",
   "sections": [
     {
       "name": "World",
       "items": [
-        "Ukraine attacks Crimea bridge again",
-        "US$1 trillion defence bill fails in US Senate",
-        "Car explosion in Iran called a 'targeted assassination'"
+        "US intelligence blames Russia for deadly Serbian factory blasts",
+        "Evacuation crews in Ukraine's Donbas under drone attack"
       ]
     },
     {
       "name": "Australia",
       "items": [
-        "Home Affairs hit by cyber attack",
-        "QantasLink pilots begin week of Christmas work bans",
-        "Disability support app Mable faces fraud and safety claims",
-        "Severe heatwave for southern Australia before Christmas"
+        "Coroner finds William Tyrrell is dead",
+        "Thousands rally as Victoria moves to revoke the Treaty",
+        "Catastrophic fire danger as southern heatwave peaks today",
+        "Mick Gatto charged with fraud and weapons offences"
       ]
     },
     {
       "name": "Moreton Bay",
-      "items": [
-        "Wet Christmas forecast for Queensland, with low cyclone chance",
-        "Story Bridge to close for three weeks from 27 December"
-      ]
+      "items": []
     },
     {
       "name": "Mauritius",
       "items": [
-        "Village council elections set for 22 August 2027",
-        "PM says the next two months are crucial for the Chagos deal"
+        "Heat builds, with up to 36°C expected this week",
+        "Satellite internet licence applications under review",
+        "French hiker rescued by helicopter at Montagne du Pouce"
       ]
     },
     {
       "name": "Claude",
-      "items": []
+      "items": [
+        "Anthropic publishes an updated Claude constitution"
+      ]
     }
   ]
 }
