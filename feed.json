@@ -1,21 +1,22 @@
 {
-  "date": "Tuesday 22 December 2026",
-  "updated": "22 Dec 2026, 6:45 AM AEST",
+  "date": "Wednesday 23 December 2026",
+  "updated": "23 Dec 2026, 6:45 AM AEST",
   "sections": [
     {
       "name": "World",
       "items": [
-        "US intelligence blames Russia for deadly Serbian factory blasts",
-        "Evacuation crews in Ukraine's Donbas under drone attack"
+        "Fears for jailed Hong Kong tycoon Jimmy Lai after reported hospitalisation",
+        "Maradona's doctor and carers jailed over his death",
+        "Israel's new PM Eisenkot to meet Trump in Florida"
       ]
     },
     {
       "name": "Australia",
       "items": [
-        "Coroner finds William Tyrrell is dead",
-        "Thousands rally as Victoria moves to revoke the Treaty",
-        "Catastrophic fire danger as southern heatwave peaks today",
-        "Mick Gatto charged with fraud and weapons offences"
+        "Bushfire threat eases near Ballarat after catastrophic fire day",
+        "Every federal MP to get duress alarm and home security",
+        "Independent grocers boom as Woolworths cyber attack drags on",
+        "NDIS agency spends record $70m on lawyers against participants"
       ]
     },
     {
@@ -25,15 +26,17 @@
     {
       "name": "Mauritius",
       "items": [
-        "Heat builds, with up to 36°C expected this week",
-        "Satellite internet licence applications under review",
-        "French hiker rescued by helicopter at Montagne du Pouce"
+        "Meth-laden dhow reaches Port-Louis with weight discrepancy",
+        "Government weighs future of Mare-Chicose landfill contract",
+        "HIV prevention pilot launched at University of Technology"
       ]
     },
     {
       "name": "Claude",
       "items": [
-        "Anthropic publishes an updated Claude constitution"
+        "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+        "Piloting a speed limit on AI self-improvement",
+        "Anthropic shares its approach to aligning Claude"
       ]
     }
   ]
