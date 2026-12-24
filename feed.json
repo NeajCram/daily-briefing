@@ -1,44 +1,42 @@
 {
-  "date": "Thursday 24 December 2026",
-  "updated": "24 Dec 2026, 6:45 AM AEST",
+  "date": "Friday 25 December 2026",
+  "updated": "25 Dec 2026, 6:45 AM AEST",
   "sections": [
     {
       "name": "World",
       "items": [
-        "Russian strikes kill at least 19 in Ukraine hours before Christmas ceasefire",
-        "Beirut blast indictment accuses ex-PM and 50 officials of murder",
-        "Trump says no immediate plan on Iran after meeting Israel's new PM"
+        "Suicide bomber kills at least 27 at Pakistan funeral",
+        "Ukraine and Russia accuse each other of breaching Christmas truce",
+        "US military starts training exercises off Cuba"
       ]
     },
     {
       "name": "Australia",
       "items": [
-        "ASIC and other agencies go offline over Christmas to avoid cyber attacks",
-        "Homes lost in fires south of Ballarat",
-        "About 170 evacuated from Tasmania's Three Capes Track",
-        "WA to buy back its freight rail network for $3.1bn"
+        "Three children found dead after boat capsizes off Tasmania",
+        "At least 50 Qantas domestic flights cancelled on Christmas Eve",
+        "Job provider MatchWorks hit by cyber attack affecting 25,000 clients"
       ]
     },
     {
       "name": "Moreton Bay",
       "items": [
-        "Severe storms forecast for south-east Queensland on Christmas Eve"
+        "Sunny Christmas Day for most of Queensland, with tide warning on the coast"
       ]
     },
     {
       "name": "Mauritius",
       "items": [
-        "PM addresses the nation over severe drought",
-        "Retailers warn of rising prices in 2027",
-        "Japan funds Rs 460m coastal radar upgrade"
+        "PM says drought rain not expected before mid-January",
+        "Households asked to cut power use in the evening heat"
       ]
     },
     {
       "name": "AI",
       "items": [
-        "OpenAI loosens restrictions for cybersecurity professionals",
-        "Cognition brings its coding agent Devin to iPhone and iPad",
-        "Indian group asks regulator to curb Meta's Muse on WhatsApp"
+        "Amazon pulls AI chatbot toys after ABC investigation",
+        "Dutch court bans sale of Meta's smart glasses",
+        "Sam Altman proposes a new federal AI safety agency"
       ]
     },
     {
