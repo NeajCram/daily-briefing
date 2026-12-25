@@ -1,42 +1,42 @@
 {
-  "date": "Friday 25 December 2026",
-  "updated": "25 Dec 2026, 6:45 AM AEST",
+  "date": "Saturday 26 December 2026",
+  "updated": "26 Dec 2026, 6:45 AM AEST",
   "sections": [
     {
       "name": "World",
       "items": [
-        "Suicide bomber kills at least 27 at Pakistan funeral",
-        "Ukraine and Russia accuse each other of breaching Christmas truce",
-        "US military starts training exercises off Cuba"
+        "Floods in Congo's capital kill at least 115",
+        "Ukraine Christmas truce largely holds despite accusations",
+        "King Charles warns of 'great harm' from new technology"
       ]
     },
     {
       "name": "Australia",
       "items": [
-        "Three children found dead after boat capsizes off Tasmania",
-        "At least 50 Qantas domestic flights cancelled on Christmas Eve",
-        "Job provider MatchWorks hit by cyber attack affecting 25,000 clients"
+        "Five dead after Bicheno boating accident",
+        "Wild Christmas Day weather batters NSW",
+        "Outback WA town evacuated as bushfire approaches",
+        "Card skimmers hit Electrolux online stores"
       ]
     },
     {
       "name": "Moreton Bay",
-      "items": [
-        "Sunny Christmas Day for most of Queensland, with tide warning on the coast"
-      ]
+      "items": []
     },
     {
       "name": "Mauritius",
       "items": [
-        "PM says drought rain not expected before mid-January",
-        "Households asked to cut power use in the evening heat"
+        "Heat persists, with up to 37°C on the coasts",
+        "Pumping resumes at Tamarind Falls",
+        "Bishop's Christmas message names drought and cost of living"
       ]
     },
     {
       "name": "AI",
       "items": [
-        "Amazon pulls AI chatbot toys after ABC investigation",
-        "Dutch court bans sale of Meta's smart glasses",
-        "Sam Altman proposes a new federal AI safety agency"
+        "Trump to sign bill tightening China's access to AI chips",
+        "Palo Alto Networks to buy AI security startup Terra",
+        "To-do app Things now works with ChatGPT and Claude"
       ]
     },
     {
