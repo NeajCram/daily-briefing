@@ -1,42 +1,40 @@
 {
-  "date": "Saturday 26 December 2026",
-  "updated": "26 Dec 2026, 6:45 AM AEST",
+  "date": "Sunday 27 December 2026",
+  "updated": "27 Dec 2026, 6:45 AM AEST",
   "sections": [
     {
       "name": "World",
       "items": [
-        "Floods in Congo's capital kill at least 115",
-        "Ukraine Christmas truce largely holds despite accusations",
-        "King Charles warns of 'great harm' from new technology"
+        "Congo's Ebola outbreak passes 7,000 deaths",
+        "Finland says object it shot down was likely a Russian cruise missile",
+        "Russian strikes hit Kyiv as Christmas ceasefire ends"
       ]
     },
     {
       "name": "Australia",
       "items": [
-        "Five dead after Bicheno boating accident",
-        "Wild Christmas Day weather batters NSW",
-        "Outback WA town evacuated as bushfire approaches",
-        "Card skimmers hit Electrolux online stores"
+        "Telstra restores mobile data after NSW and ACT outage",
+        "Sydney to Hobart under way in light winds",
+        "Retailers hope for $1.64bn Boxing Day boost"
       ]
     },
     {
       "name": "Moreton Bay",
-      "items": []
+      "items": [
+        "Story Bridge now closed until 18 January"
+      ]
     },
     {
       "name": "Mauritius",
       "items": [
-        "Heat persists, with up to 37°C on the coasts",
-        "Pumping resumes at Tamarind Falls",
-        "Bishop's Christmas message names drought and cost of living"
+        "Rs 300m of cannabis found hidden in a table from India",
+        "Mauritius and Dangote group explore financing partnership"
       ]
     },
     {
       "name": "AI",
       "items": [
-        "Trump to sign bill tightening China's access to AI chips",
-        "Palo Alto Networks to buy AI security startup Terra",
-        "To-do app Things now works with ChatGPT and Claude"
+        "2026 was the year of AI 'pace-quitting'"
       ]
     },
     {
