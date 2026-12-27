@@ -1,40 +1,41 @@
 {
-  "date": "Sunday 27 December 2026",
-  "updated": "27 Dec 2026, 6:45 AM AEST",
+  "date": "Monday 28 December 2026",
+  "updated": "28 Dec 2026, 6:45 AM AEST",
   "sections": [
     {
       "name": "World",
       "items": [
-        "Congo's Ebola outbreak passes 7,000 deaths",
-        "Finland says object it shot down was likely a Russian cruise missile",
-        "Russian strikes hit Kyiv as Christmas ceasefire ends"
+        "Israel launches fresh strikes on Lebanon after killing Hezbollah commander (Developing)",
+        "US moves tanker aircraft to Florida amid Cuba speculation (Intent unconfirmed)",
+        "Analysis: how Türkiye became too powerful to ignore (Analysis)"
       ]
     },
     {
       "name": "Australia",
       "items": [
-        "Telstra restores mobile data after NSW and ACT outage",
-        "Sydney to Hobart under way in light winds",
-        "Retailers hope for $1.64bn Boxing Day boost"
+        "Tropical low forecast to become Cyclone Owen before far-north Queensland landfall (Developing)",
+        "Bunnings data breach may be larger than first thought (Developing)",
+        "Sydney to Hobart: Tribeca Loyal leads, finish expected Monday",
+        "New rules for Tasmanian salmon farms after fur seal deaths"
       ]
     },
     {
       "name": "Moreton Bay",
-      "items": [
-        "Story Bridge now closed until 18 January"
-      ]
+      "items": []
     },
     {
       "name": "Mauritius",
       "items": [
-        "Rs 300m of cannabis found hidden in a table from India",
-        "Mauritius and Dangote group explore financing partnership"
+        "Inquiry opened into death of young man in police custody (Developing)",
+        "Festival preparations begin with a call to save water",
+        "Statistics Mauritius forecasts growth slowing to 3% in 2026"
       ]
     },
     {
       "name": "AI",
       "items": [
-        "2026 was the year of AI 'pace-quitting'"
+        "Google adds Gemini guardrails against weakening cryptography",
+        "North Korean crypto hacks reportedly used US AI tools (Unconfirmed)"
       ]
     },
     {
